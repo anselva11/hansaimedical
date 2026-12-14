@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    color: #202B3C;
+    background-color: #FFFFFF;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Custom subtle scrollbars for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Crisp architectural grid hairline background */
+.bg-architectural-grid {
+  background-image: linear-gradient(to right, rgba(9, 38, 77, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 38, 77, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
